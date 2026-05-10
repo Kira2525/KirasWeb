@@ -1,0 +1,74 @@
+@media (max-width: 760px) {
+
+  .header {
+    padding: 18px 6%;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 90px;
+    right: 6%;
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    display: none;
+    width: 230px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .hero {
+    padding: 70px 6%;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-text {
+    font-size: 17px;
+  }
+
+  .hero-card {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .section,
+  .cta {
+    padding: 70px 6%;
+  }
+
+  .section h2,
+  .cta h2 {
+    font-size: 34px;
+  }
+
+  .template-grid,
+  .service-grid,
+  .pricing-grid,
+  .process-grid,
+  .faq-grid,
+  .about-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .template-meta {
+    flex-direction: column;
+  }
+
+  .logo-text {
+    font-size: 21px;
+  }
+
+}
